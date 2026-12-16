@@ -1,4 +1,8 @@
-"""Load-Bearing Excuse: print the one line."""
+"""Load-Bearing Excuse: print the one line.
+
+The excuse is load-bearing because the shifted logs became evidence:
+correcting the clock would move the alibi they now support.
+"""
 
 
 def line() -> str:
